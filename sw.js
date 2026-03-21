@@ -1,4 +1,4 @@
-const CACHE_NAME = 'inventory-safe-v3';
+const CACHE_NAME = 'inventory-safe-v4';
 const ASSETS = [
   './',
   './index.html',
