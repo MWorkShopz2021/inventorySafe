@@ -360,3 +360,12 @@ input:focus {
 
 /* Utility */
 .hidden { display: none !important; }
+
+/* Corrección de superposición en móviles */
+@media (max-width: 768px) {
+    .fab {
+        bottom: calc(2rem + 64px); /* Eleva el FAB por encima de la altura del botón Limpiar (64px) */
+    }
+}
+
+
